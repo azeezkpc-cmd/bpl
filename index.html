@@ -112,11 +112,14 @@ const ready = async () => {
   };
   firebase.initializeApp(c);
   const db = firebase.database();
-  // Firestore settings/main listener removed (Realtime Database active)
   const r0 = store.get('role');
-  dl = async save({filename, data}) => {
+  const dl = async ({filename, data}) => {
     const a = document.createElement('a');
     a.href = URL.createObjectURL(data);
+    a.download = filename;
+    a.click();
+  };
+};
     a.download = filename;
     a.click();
   };
