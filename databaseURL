@@ -105,10 +105,22 @@ const fail=e=>{console.error(e);return 'സേവ് ചെയ്യാനായ
 const dbErr=m=>{$('dberr').textContent=m;$('dberr').hidden=!m};
 const NODB='ഡാറ്റാബേസുമായി ബന്ധപ്പെടാനായില്ല. ഇന്റർനെറ്റ് പരിശോധിച്ച് പേജ് വീണ്ടും തുറക്കുക.';
 
-let auth=null;
-const ready=(async()=>{const c=await(await fetch('/__/firebase/init.json')).json();firebase.initializeApp(c);auth=firebase.auth();db=firebase.firestore();await new Promise(r=>{const u=auth.onAuthStateChanged(x=>{u();r(x)})});
- db.doc('settings/main').onSnapshot(s=>{cfg=s.exists?s.data():{};paintCfg()},e=>console.error(e));const r0=store.get('role');if(r0==='user'||r0==='admin'&&auth.currentUser)enter(r0,store.get('view'))})().catch(e=>{console.error(e);dbErr(NODB);$('lerr').textContent=NODB});
-dl={async save({filename,data}){const a=document.createElement('a');a.href=URL.createObjectURL(data);a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000)}};
+let auth = null;
+const ready = async () => {
+  const c = {
+    databaseURL: "https://bpl-list-5a714-default-rtdb.asia-southeast1.firebasedatabase.app"
+  };
+  firebase.initializeApp(c);
+  const db = firebase.database();
+  // Firestore settings/main listener removed (Realtime Database active)
+  const r0 = store.get('role');
+  dl = async save({filename, data}) => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(data);
+    a.download = filename;
+    a.click();
+  };
+};
 
 function paintCfg(){const t=cfg.types?.length?cfg.types:TYPES,v=$('ctype').value;
  $('org').textContent=cfg.org||'സർട്ടിഫിക്കറ്റ് അപേക്ഷ';
