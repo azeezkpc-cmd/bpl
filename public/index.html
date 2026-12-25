@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ml"><head><meta charset="utf-8">
+<title>സർട്ടിഫിക്കറ്റ് അപേക്ഷ</title>
+<meta name="description" content="സർട്ടിഫിക്കറ്റിനായി ഓൺലൈനായി അപേക്ഷിക്കാനും സ്ഥിതി അറിയാനുമുള്ള വെബ്സൈറ്റ്">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manjari:wght@400;700&family=Noto+Sans+Malayalam:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0d16);--ink:light-dark(#2a1020,#f8e9f0);--soft:light-dark(#fbeaf1,#321726);--line:light-dark(#d9b8c7,#643e51);--plum:#651b40;--link:light-dark(#8a1f55,#ffb3d2);--sun:#ffc727;--mute:light-dark(#6d4a5b,#d0adbd);--ok:light-dark(#14663b,#7fdca6);--no:light-dark(#a81e1e,#ff9d93)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Noto Sans Malayalam',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manjari,'Noto Sans Malayalam',sans-serif;line-height:1.25;margin:0}h1{font-size:clamp(32px,5vw,46px)}h2{font-size:30px}p{margin:.5em 0}
+button,input,select,textarea{font:inherit;color:inherit}
+input,select,textarea{width:100%;min-height:46px;padding:9px 12px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg)}
+label{display:block;font-weight:600;font-size:15px}label>*{margin-top:4px;font-weight:400}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.b{min-height:46px;padding:9px 20px;border:1.5px solid var(--plum);border-radius:6px;background:var(--plum);color:#fff;font-weight:600;cursor:pointer}
+.b:disabled{opacity:.55;cursor:default}.b.alt{background:transparent;color:var(--ink);border-color:var(--line)}.b.sun{background:var(--sun);border-color:var(--sun);color:#2a1020}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.err{color:var(--no);font-weight:600;min-height:1.6em}.mute{color:var(--mute);font-size:14px}
+.wrap{max-width:1160px;margin:auto;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.st{font-weight:600;white-space:nowrap}.approved{color:var(--ok)}.rejected{color:var(--no)}.pending{color:var(--link)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#login{min-height:100vh;display:grid;grid-template-columns:1.1fr 1fr}
+.art{background:var(--plum);display:grid;place-items:center;overflow:hidden;padding:24px}.art svg{width:min(100%,520px);overflow:visible}
+.in{display:grid;align-content:center;gap:18px;padding:40px max(5vw,16px)}.in form{display:grid;gap:12px;max-width:400px}
+@media(max-width:640px){#login{grid-template-columns:1fr;grid-template-rows:240px 1fr}.art{padding:0}.art svg{width:330px}.in{align-content:start;padding-top:28px}}
+</style>
+<main id="login">
+<div class="art"><svg viewBox="0 0 500 440" aria-hidden="true">
+<circle cx="380" cy="110" r="150" fill="#7d2a54"/><g transform="rotate(-7 250 220)"><rect x="82" y="72" width="350" height="290" rx="4" fill="#3f0c26"/><rect x="70" y="58" width="350" height="290" rx="4" fill="#fff6dd"/><rect x="84" y="72" width="322" height="262" fill="none" stroke="#ffc727" stroke-width="5"/><rect x="92" y="80" width="306" height="246" fill="none" stroke="#651b40"/>
+<text x="245" y="132" text-anchor="middle" font-family="Manjari" font-weight="700" font-size="29" fill="#651b40">സർട്ടിഫിക്കറ്റ്</text>
+<g fill="#dcbf9d"><rect x="150" y="152" width="190" height="6"/><rect x="122" y="184" width="246" height="7"/><rect x="122" y="204" width="246" height="7"/><rect x="122" y="224" width="170" height="7"/></g><path d="M125 290q14-30 22-8t18-8 20 8 30-6" fill="none" stroke="#651b40" stroke-width="3"/><path d="M120 304h110" stroke="#dcbf9d" stroke-width="2"/>
+<path d="M322 285l-14 62 24-13 14 22 10-70z" fill="#d99b00"/><circle cx="338" cy="272" r="37" fill="#ffc727"/><path d="M338 235a37 37 0 0 1 0 74z" fill="#eeb010"/><circle cx="338" cy="272" r="26" fill="#fff6dd"/><path d="M325 272l9 10 18-20" fill="none" stroke="#651b40" stroke-width="6"/></g></svg></div>
+<div class="in"><h1>സർട്ടിഫിക്കറ്റ് അപേക്ഷ</h1>
+<form id="lf"><label>യൂസർ നെയിം<input id="uname" autocomplete="off" autocapitalize="none" spellcheck="false"></label>
+<button class="b">ലോഗിൻ</button><div class="err" id="lerr" role="alert"></div></form>
+<p class="mute">പാസ്‌വേഡ് ആവശ്യമില്ല. അപേക്ഷകർ user1 എന്ന് നൽകുക.</p></div>
+</main>
+
+<style>
+header{background:var(--plum);color:#fff}header>div{max-width:1160px;margin:auto;padding:12px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}header b{font:700 21px/1.3 Manjari,sans-serif;margin-right:auto}header .b.alt{border-color:#fff8;color:#fff}
+nav{background:var(--soft)}nav>div{max-width:1160px;margin:auto;padding:0 max(5vw,16px);display:flex;flex-wrap:wrap}nav button{min-height:52px;padding:8px 14px;border:0;border-bottom:4px solid transparent;background:none;cursor:pointer;font-weight:600}nav [aria-current=true]{border-color:var(--sun)}
+</style>
+<div id="app" hidden>
+<header><div><b id="org">സർട്ടിഫിക്കറ്റ് അപേക്ഷ</b><span id="who"></span><button class="b alt" id="out">ലോഗൗട്ട്</button></div></header>
+<nav><div id="nav"></div></nav>
+<p class="wrap err" id="dberr" style="padding-block:14px 0" role="alert" hidden></p>
+
+<style>.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:24px 0}.full{grid-column:1/-1}@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="wrap" id="v-apply" hidden><h2>പുതിയ അപേക്ഷ</h2><p class="mute">* അടയാളമുള്ളവ നിർബന്ധമാണ്.</p>
+<form id="af"><div class="grid">
+<label>സർട്ടിഫിക്കറ്റിന്റെ തരം *<select id="ctype" required></select></label>
+<label>അപേക്ഷകന്റെ പേര് *<input id="name" required maxlength="100"></label>
+<label>പിതാവ് / രക്ഷിതാവിന്റെ പേര് *<input id="guardian" required maxlength="100"></label>
+<label>ജനന തീയതി *<input id="dob" type="date" required></label>
+<label>ലിംഗം<select id="gender"><option value="">തിരഞ്ഞെടുക്കുക</option><option>സ്ത്രീ</option><option>പുരുഷൻ</option><option>മറ്റുള്ളവ</option></select></label>
+<label>മൊബൈൽ നമ്പർ (10 അക്കം) *<input id="phone" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required></label>
+<label class="full">വിലാസം *<textarea id="address" rows="3" required maxlength="400"></textarea></label>
+<label class="full">സർട്ടിഫിക്കറ്റിന്റെ ആവശ്യം *<textarea id="purpose" rows="2" required maxlength="300"></textarea></label></div>
+<label class="row" style="font-weight:400"><input type="checkbox" id="agree" required style="width:24px;min-height:24px;margin:0"><span style="flex:1;margin:0">മുകളിൽ നൽകിയ വിവരങ്ങൾ ശരിയാണെന്ന് ഞാൻ സത്യപ്പെടുത്തുന്നു.</span></label>
+<p class="err" id="aerr" role="alert"></p><button class="b" id="send">അപേക്ഷ സമർപ്പിക്കുക</button></form>
+<div id="done" hidden style="background:var(--soft);padding:28px;margin-top:20px"><h3>അപേക്ഷ ലഭിച്ചു</h3><p>നിങ്ങളുടെ അപേക്ഷാ നമ്പർ</p><p id="newid" style="font:700 40px/1.2 Manjari,sans-serif;margin:0"></p><p>സ്ഥിതി അറിയാൻ ഈ നമ്പറും മൊബൈൽ നമ്പറും വേണം. എഴുതി സൂക്ഷിക്കുക.</p><button class="b" id="again">മറ്റൊരു അപേക്ഷ നൽകുക</button></div></section>
+
+<section class="wrap" id="v-status" hidden><h2>അപേക്ഷയുടെ സ്ഥിതി</h2>
+<form id="sf" class="grid"><label>അപേക്ഷാ നമ്പർ<input id="sid" required autocomplete="off"></label><label>മൊബൈൽ നമ്പർ<input id="sph" inputmode="numeric" required maxlength="10"></label><div class="full"><button class="b">പരിശോധിക്കുക</button><p class="err" id="serr" role="alert"></p></div></form><div id="sres"></div></section>
+
+<style>
+#tabs{margin:20px 0}#tabs button{min-height:44px;padding:6px 16px;border:1.5px solid var(--line);border-radius:6px;background:none;cursor:pointer}#tabs [aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:#2a1020;font-weight:600}
+.item{display:grid;grid-template-columns:110px minmax(0,1.3fr) minmax(0,1fr) auto auto;gap:4px 18px;align-items:center;width:100%;text-align:left;padding:14px 4px;border:0;border-bottom:1px solid var(--line);background:none;cursor:pointer}.item:hover{background:var(--soft)}
+@media(max-width:680px){.item{grid-template-columns:minmax(0,1fr) auto}.item>:nth-child(3){grid-row:2;grid-column:1}.item>:nth-child(1){grid-row:3}.item>:nth-child(2){grid-row:1;grid-column:1}.item>:nth-child(4){grid-row:3;grid-column:2}.item>:nth-child(5){grid-row:1;grid-column:2}}
+.empty{background:var(--soft);padding:40px 24px;text-align:center}
+</style>
+<section class="wrap" id="v-list" hidden><h2>ലഭിച്ച അപേക്ഷകൾ</h2><div id="tabs" class="row"></div>
+<input id="q" type="search" aria-label="തിരയുക" placeholder="പേര്, അപേക്ഷാ നമ്പർ, മൊബൈൽ എന്നിവ വഴി തിരയുക"><div id="list" style="margin-top:14px"></div></section>
+
+<section class="wrap" id="v-set" hidden><h2>ക്രമീകരണങ്ങൾ</h2><p class="mute">ഈ വിവരങ്ങൾ ഇനി അനുവദിക്കുന്ന സർട്ടിഫിക്കറ്റുകളിൽ അച്ചടിക്കും.</p>
+<form id="cf"><div class="grid"><label>സ്ഥാപനത്തിന്റെ പേര് *<input id="s-org" required maxlength="120"></label><label>സ്ഥലം / വിലാസം<input id="s-place" maxlength="200"></label><label>അനുവദിക്കുന്ന ആളുടെ പേര്<input id="s-officer" maxlength="100"></label><label>സ്ഥാനപ്പേര്<input id="s-title" maxlength="100"></label><label class="full">സർട്ടിഫിക്കറ്റ് തരങ്ങൾ (ഒരു വരിയിൽ ഒന്ന്) *<textarea id="s-types" rows="6" required></textarea></label></div><button class="b">സേവ് ചെയ്യുക</button><p class="err" id="cmsg" role="status"></p></form></section>
+</div>
+
+<style>
+dialog{width:min(760px,calc(100% - 24px));max-height:92vh;overflow:auto;border:0;border-radius:8px;padding:clamp(18px,4vw,32px);background:var(--bg);color:var(--ink)}dialog::backdrop{background:#1d0d16cc}
+dl{display:grid;grid-template-columns:minmax(110px,.7fr) minmax(0,2fr);margin:18px 0}dt,dd{margin:0;padding:8px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere;white-space:pre-line}dt{color:var(--mute);font-size:15px}
+.cert{background:#fffaf0;color:#2a1020;border:6px solid #ffc727;outline:1.5px solid #651b40;outline-offset:-14px;padding:clamp(30px,6vw,52px);text-align:center;margin:18px 0;overflow-wrap:anywhere}.cert h2{color:#651b40;margin:18px 0}.cert h3{font-size:24px}.cert .txt{text-align:left;line-height:2}.cert .ft{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;text-align:left;margin-top:36px}
+</style>
+<dialog id="dlg" aria-labelledby="dh"><div class="row"><h2 id="dh" style="margin-right:auto"></h2><button class="b alt" id="dx">അടയ്ക്കുക</button></div><div id="db"></div>
+<div id="rej" hidden><label>നിരസിക്കാനുള്ള കാരണം *<textarea id="reason" rows="3" maxlength="400"></textarea></label></div><p class="err" id="derr" role="alert"></p><div class="row" id="da"></div></dialog>
+
+<script src="https://www.gstatic.com/firebasejs/12.0.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.0.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/12.0.0/firebase-firestore-compat.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const USERS={user1:'user',admin1:'admin'},ST={pending:'പരിശോധനയിൽ',approved:'അനുവദിച്ചു',rejected:'നിരസിച്ചു'};
+const NAV={user:[['apply','പുതിയ അപേക്ഷ'],['status','അപേക്ഷയുടെ സ്ഥിതി']],admin:[['list','അപേക്ഷകൾ'],['set','ക്രമീകരണങ്ങൾ']]};
+const TYPES=['താമസ സർട്ടിഫിക്കറ്റ്','സ്വഭാവ സർട്ടിഫിക്കറ്റ്','അംഗത്വ സർട്ടിഫിക്കറ്റ്','പങ്കാളിത്ത സർട്ടിഫിക്കറ്റ്','മറ്റുള്ളവ'];
+let role='',view='',filter='pending',rows=null,cfg={},cur=null,db=null,dl=null,off=null,cfgReady=false;
+const store={get(k){try{return sessionStorage.getItem(k)}catch{return null}},set(k,v){try{sessionStorage.setItem(k,v)}catch{}}};
+const date=t=>{if(!t)return'';const d=typeof t==='number'?new Date(t):new Date(t+'T00:00');return [d.getDate(),d.getMonth()+1,d.getFullYear()].map(n=>String(n).padStart(2,'0')).join('/')};
+const st=a=>`<span class="st ${esc(a.status)}">${esc(ST[a.status])}</span>`;
+const fail=e=>{console.error(e);return 'സേവ് ചെയ്യാനായില്ല. ഇന്റർനെറ്റ് പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.'};
+const dbErr=m=>{$('dberr').textContent=m;$('dberr').hidden=!m};
+const NODB='ഡാറ്റാബേസുമായി ബന്ധപ്പെടാനായില്ല. ഇന്റർനെറ്റ് പരിശോധിച്ച് പേജ് വീണ്ടും തുറക്കുക.';
+
+let auth=null;
+const ready=(async()=>{const c=await(await fetch('/__/firebase/init.json')).json();firebase.initializeApp(c);auth=firebase.auth();db=firebase.firestore();await new Promise(r=>{const u=auth.onAuthStateChanged(x=>{u();r(x)})});
+ db.doc('settings/main').onSnapshot(s=>{cfg=s.exists?s.data():{};paintCfg()},e=>console.error(e));const r0=store.get('role');if(r0==='user'||r0==='admin'&&auth.currentUser)enter(r0,store.get('view'))})().catch(e=>{console.error(e);dbErr(NODB);$('lerr').textContent=NODB});
+dl={async save({filename,data}){const a=document.createElement('a');a.href=URL.createObjectURL(data);a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9000)}};
+
+function paintCfg(){const t=cfg.types?.length?cfg.types:TYPES,v=$('ctype').value;
+ $('org').textContent=cfg.org||'സർട്ടിഫിക്കറ്റ് അപേക്ഷ';
+ $('ctype').innerHTML='<option value="">തിരഞ്ഞെടുക്കുക</option>'+t.map(x=>`<option>${esc(x)}</option>`).join('');if(t.includes(v))$('ctype').value=v;
+ if(!$('cf').contains(document.activeElement)){for(const k of['org','place','officer','title'])$('s-'+k).value=cfg[k]||'';$('s-types').value=t.join('\n')}}
+paintCfg();
+
+function watch(){if(!db||off)return;const t=setTimeout(()=>{if(!rows)dbErr(NODB)},10000);
+ off=db.collection('applications').onSnapshot(s=>{clearTimeout(t);dbErr('');rows=s.docs.map(d=>({...d.data(),id:d.id})).sort((a,b)=>b.at-a.at);paintList()},e=>{clearTimeout(t);console.error(e);dbErr('അപേക്ഷകൾ വായിക്കാനായില്ല. പേജ് വീണ്ടും തുറക്കുക.')})}
+
+function enter(r,v){role=r;$('login').hidden=!!r;$('app').hidden=!r;store.set('role',r);if(!r){off?.();off=null;rows=null;$('sres').innerHTML='';$('uname').value='';return}
+ $('who').textContent=r==='admin'?'admin1':'user1';$('nav').innerHTML=NAV[r].map(([k,t])=>`<button data-v="${k}">${t}</button>`).join('');go(NAV[r].some(n=>n[0]===v)?v:NAV[r][0][0]);if(r==='admin'){paintList();watch()}scrollTo(0,0)}
+function go(v){view=v;store.set('view',v);for(const k of['apply','status','list','set'])$('v-'+k).hidden=k!==v;document.querySelectorAll('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===v))}
+$('nav').onclick=e=>{const b=e.target.closest('button');if(b)go(b.dataset.v)};
+$('out').onclick=()=>{enter('');auth?.signOut()};
+$('lf').onsubmit=e=>{e.preventDefault();const r=USERS[$('uname').value.trim().toLowerCase()];$('lerr').textContent=r?'':'ഈ യൂസർ നെയിം ശരിയല്ല.';if(r==='admin')adminIn();else if(r)enter(r)};
+async function adminIn(){if(!auth){$('lerr').textContent=NODB;return}
+ try{if(!auth.currentUser)await auth.signInWithPopup(new firebase.auth.GoogleAuthProvider());await db.collection('applications').limit(1).get({source:'server'});enter('admin')}
+ catch(e){console.error(e);const no=e.code==='permission-denied';if(no)await auth.signOut();$('lerr').textContent=no?'ഈ Google അക്കൗണ്ടിന് അഡ്മിൻ അനുമതിയില്ല.':'അഡ്മിൻ ലോഗിൻ പൂർത്തിയായില്ല. വീണ്ടും ശ്രമിക്കുക.'}}
+
+$('af').onsubmit=async e=>{e.preventDefault();$('aerr').textContent='';const a={};for(const k of['ctype','name','guardian','dob','gender','phone','address','purpose'])a[k]=$(k).value.trim();
+ if(['name','guardian','address','purpose'].some(k=>!a[k])){$('aerr').textContent='നിർബന്ധമായ എല്ലാ വിവരങ്ങളും പൂരിപ്പിക്കുക.';return}
+ if(new Date(a.dob+'T00:00')>new Date()){$('aerr').textContent='ജനന തീയതി ശരിയല്ല.';return}
+ $('send').disabled=true;try{await ready;if(!db)throw Error('no db');const no=String(new Date().getFullYear()).slice(2)+'-'+(10000000+crypto.getRandomValues(new Uint32Array(1))[0]%90000000);
+ await db.doc('applications/'+no+'_'+a.phone).set({...a,no,status:'pending',at:Date.now()});$('af').reset();$('af').hidden=true;$('newid').textContent=no;$('done').hidden=false;$('sid').value=no;$('sph').value=a.phone}catch(x){$('aerr').textContent=fail(x)}$('send').disabled=false};
+$('again').onclick=()=>{$('done').hidden=true;$('af').hidden=false};
+
+const facts=(a,all)=>'<dl>'+[['സ്ഥിതി',st(a),1],['സർട്ടിഫിക്കറ്റ്',a.ctype],['പേര്',a.name],...(all?[['രക്ഷിതാവ്',a.guardian],['ജനന തീയതി',date(a.dob)],['ലിംഗം',a.gender],['മൊബൈൽ',a.phone],['വിലാസം',a.address],['ആവശ്യം',a.purpose]]:[]),['അപേക്ഷിച്ച തീയതി',date(a.at)],['തീരുമാനിച്ച തീയതി',date(a.decidedAt)],['നിരസിച്ച കാരണം',a.reason]].filter(r=>r[1]).map(([k,v,h])=>`<dt>${k}</dt><dd>${h?v:esc(v)}</dd>`).join('')+'</dl>';
+const cert=a=>`<div class="cert"><h3>${esc(a.org)}</h3><div>${esc(a.place)}</div><h2>${esc(a.ctype==='മറ്റുള്ളവ'?'സർട്ടിഫിക്കറ്റ്':a.ctype)}</h2><p class="txt">${esc(a.address)} എന്ന വിലാസത്തിലുള്ള <b>${esc(a.name)}</b> (രക്ഷിതാവ്: ${esc(a.guardian)}, ജനന തീയതി: ${date(a.dob)}) എന്നയാൾക്ക് അപേക്ഷയുടെ അടിസ്ഥാനത്തിൽ ഈ സർട്ടിഫിക്കറ്റ് അനുവദിക്കുന്നു.</p><p class="txt">ആവശ്യം: ${esc(a.purpose)}</p><div class="ft"><div>നമ്പർ: ${esc(a.no)}<br>തീയതി: ${date(a.decidedAt)}</div><div>ഒപ്പ്: ____________<br><b>${esc(a.officer)}</b><br>${esc(a.title)}</div></div></div>`;
+
+$('sf').onsubmit=async e=>{e.preventDefault();$('serr').textContent='';$('sres').innerHTML='';try{await ready;if(!db)throw Error('no db');const id=$('sid').value.trim()+'_'+$('sph').value.trim(),s=/^\d\d-\d{8}_\d{10}$/.test(id)?await db.doc('applications/'+id).get():null,a=s?.exists?{...s.data(),id}:null;
+ if(!a){$('serr').textContent='ഈ നമ്പറുകളിൽ അപേക്ഷ കണ്ടെത്തിയില്ല.';return}
+ $('sres').innerHTML=facts(a)+(a.status==='approved'?'<button class="b sun">സർട്ടിഫിക്കറ്റ് കാണുക</button>':'');const b=$('sres').querySelector('button');if(b)b.onclick=()=>showCert(a)}catch(x){console.error(x);$('serr').textContent='പരിശോധിക്കാനായില്ല. വീണ്ടും ശ്രമിക്കുക.'}};
+
+function paintList(){const r=rows||[],n=k=>r.filter(a=>k==='all'||a.status===k).length,q=$('q').value.trim().toLowerCase();
+ $('tabs').innerHTML=[...Object.entries(ST),['all','എല്ലാം']].map(([k,t])=>`<button data-f="${k}" aria-pressed="${k===filter}">${t} (${n(k)})</button>`).join('');
+ const x=r.filter(a=>(filter==='all'||a.status===filter)&&[a.name,a.no,a.phone,a.ctype].join(' ').toLowerCase().includes(q));
+ $('list').innerHTML=!rows?'<div class="empty">അപേക്ഷകൾ എടുക്കുന്നു…</div>':x.length?x.map(a=>`<button class="item" data-id="${esc(a.id)}"><span>${esc(a.no)}</span><b>${esc(a.name)}</b><span>${esc(a.ctype)}</span><span class="mute">${date(a.at)}</span>${st(a)}</button>`).join(''):`<div class="empty">${r.length?'ഇവിടെ കാണിക്കാൻ അപേക്ഷകളില്ല.':'ഇതുവരെ അപേക്ഷകളൊന്നും ലഭിച്ചിട്ടില്ല. user1 ആയി ലോഗിൻ ചെയ്ത് ആദ്യ അപേക്ഷ നൽകാം.'}</div>`}
+$('q').oninput=paintList;$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){filter=b.dataset.f;paintList();$('tabs').querySelector('[aria-pressed=true]').focus()}};
+$('list').onclick=e=>{const b=e.target.closest('.item');if(b)open(rows.find(a=>a.id===b.dataset.id))};
+
+const act=l=>{$('da').innerHTML='';for(const[t,c,f]of l){const b=document.createElement('button');b.className='b '+c;b.textContent=t;b.onclick=f;$('da').append(b)}};
+const show=(h,b)=>{$('dh').textContent=h;$('db').innerHTML=b;$('derr').textContent='';$('rej').hidden=true;$('reason').value='';if(!$('dlg').open)$('dlg').showModal()};
+function open(a){cur=a;show(a.no,facts(a,1));
+ act(a.status==='pending'?[['സർട്ടിഫിക്കറ്റ് അനുവദിക്കുക','',approve],['നിരസിക്കുക','alt',reject]]:[...(a.status==='approved'?[['സർട്ടിഫിക്കറ്റ് കാണുക','sun',()=>showCert(a)]]:[]),['തീരുമാനം പിൻവലിക്കുക','alt',()=>save({status:'pending',decidedAt:0,reason:''})]])}
+async function save(p){const bs=[...$('da').children];bs.forEach(b=>b.disabled=true);try{await db.doc('applications/'+cur.id).update(p);open({...cur,...p})}catch(x){$('derr').textContent=fail(x);bs.forEach(b=>b.disabled=false)}}
+function approve(){if(!cfg.org){$('dlg').close();go('set');$('cmsg').textContent='സർട്ടിഫിക്കറ്റ് അനുവദിക്കും മുമ്പ് സ്ഥാപനത്തിന്റെ പേര് നൽകി സേവ് ചെയ്യുക.';$('s-org').focus();return}
+ save({status:'approved',decidedAt:Date.now(),reason:'',org:cfg.org,place:cfg.place||'',officer:cfg.officer||'',title:cfg.title||''})}
+function reject(){$('rej').hidden=false;$('reason').focus();act([['നിരസിക്കൽ സ്ഥിരീകരിക്കുക','',()=>{const r=$('reason').value.trim();if(!r){$('derr').textContent='കാരണം എഴുതുക.';return}save({status:'rejected',decidedAt:Date.now(),reason:r})}],['റദ്ദാക്കുക','alt',()=>open(cur)]])}
+function showCert(a){show('സർട്ടിഫിക്കറ്റ്',cert(a));act(dl?[['ഡൗൺലോഡ് ചെയ്യുക','sun',async()=>{const css=[...document.querySelectorAll('style')].map(s=>s.textContent).find(s=>s.includes('.cert{')).match(/\.cert.*/)[0];
+ const html=`<!DOCTYPE html><html lang="ml"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>${esc(a.no)}</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manjari:wght@700&family=Noto+Sans+Malayalam:wght@400;600&display=swap"><style>*{box-sizing:border-box;print-color-adjust:exact;-webkit-print-color-adjust:exact}body{max-width:800px;margin:30px auto;padding:0 12px;font:17px/1.65 'Noto Sans Malayalam',sans-serif}h2,h3{font-family:Manjari,sans-serif;margin:0}h2{font-size:32px}button{font:inherit;padding:10px 20px}@media print{button{display:none}}${css}</style>${cert(a)}<button onclick="print()">പ്രിന്റ് / PDF</button></html>`;
+ try{await dl.save({filename:'certificate-'+a.no+'.html',data:new Blob([html],{type:'text/html'})})}catch(x){console.error(x);$('derr').textContent='ഡൗൺലോഡ് നടന്നില്ല.'}}]]:[])}
+$('dx').onclick=()=>$('dlg').close();
+
+$('cf').onsubmit=async e=>{e.preventDefault();const o={types:[...new Set($('s-types').value.split('\n').map(s=>s.trim()).filter(Boolean))]};for(const k of['org','place','officer','title'])o[k]=$('s-'+k).value.trim();
+ if(!o.org||!o.types.length){$('cmsg').textContent='സ്ഥാപനത്തിന്റെ പേരും ഒരു തരമെങ്കിലും നൽകുക.';return}
+ try{if(!db)throw Error('no db');await db.doc('settings/main').set(o);$('cmsg').textContent='സേവ് ചെയ്തു.'}catch(x){$('cmsg').textContent=fail(x)}};
+}
+</script>
+</body></html>
